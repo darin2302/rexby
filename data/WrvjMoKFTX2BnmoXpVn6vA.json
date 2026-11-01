@@ -23,7 +23,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Mýrdalshreppur"
     ],
     "detail": {
@@ -174,7 +174,7 @@
     "duration": "Short",
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 99
+      "amount": 98.7
     },
     "location": {
       "lat": "64.1164891",
@@ -186,7 +186,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Kópavogsbær"
+      "Kópavogur"
     ],
     "detail": {
       "activityLevel": null,
@@ -253,7 +253,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {
       "activityLevel": null,
@@ -311,7 +311,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 227
+      "amount": 226.8
     },
     "location": {
       "lat": "64.2562828",
@@ -322,7 +322,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Bláskógabyggð"
     ],
     "detail": {
@@ -383,7 +383,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Vestmannaeyjabær"
+      "South Iceland",
+      "Vestmannaeyjar"
     ],
     "detail": {
       "activityLevel": null,
@@ -483,7 +484,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Hrunamannahreppur"
     ],
     "detail": {
@@ -562,7 +563,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Vestmannaeyjabær"
+      "South Iceland",
+      "Vestmannaeyjar"
     ],
     "detail": {
       "activityLevel": null,
@@ -640,8 +642,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {},
     "media": [
@@ -769,8 +771,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {
       "activityLevel": null,
@@ -812,7 +814,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Skaftárhreppur"
     ],
     "detail": {
@@ -879,8 +881,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Borgarfjarðarhreppur"
+      "East Iceland",
+      "Múlaþing"
     ],
     "detail": {
       "activityLevel": null,
@@ -962,8 +964,8 @@
     "website": "https://ingolfsskali.is/",
     "regionNames": [
       "Iceland",
-      "Southern Region",
-      "Sveitarfélagið Ölfus"
+      "South Iceland",
+      "Ölfus"
     ],
     "detail": {
       "activityLevel": null,
@@ -1284,7 +1286,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {
       "activityLevel": null,
@@ -1430,7 +1432,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 17
+      "amount": 16.72
     },
     "media": [
       {
@@ -1518,8 +1520,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {
       "activityLevel": null,
@@ -1783,7 +1785,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Hrunamannahreppur"
     ],
     "detail": {},
@@ -1890,7 +1892,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing ytra"
     ],
     "detail": {
@@ -1961,7 +1963,7 @@
     "duration": "Short",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 110
+      "amount": 114.66
     },
     "location": {
       "lat": "64.0477153",
@@ -1972,8 +1974,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {
       "activityLevel": 2,
@@ -2055,7 +2057,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 272
+      "amount": 271.95
     },
     "location": {
       "lat": "63.6409082",
@@ -2066,7 +2068,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing eystra"
     ],
     "detail": {
@@ -2163,8 +2165,8 @@
     "website": "http://adventures.is/",
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {
       "activityLevel": null,
@@ -2210,7 +2212,7 @@
     "website": "https://www.icelandia.com/tours/snowmobile-adventure-on-myrdalsjokull-glacier",
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Bláskógabyggð"
     ],
     "detail": {
@@ -2265,8 +2267,8 @@
     "website": "https://specialtours.is/",
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
-      "Akureyrarkaupstaður"
+      "North Iceland",
+      "Akureyri"
     ],
     "detail": {
       "activityLevel": null,
@@ -2386,7 +2388,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Grímsnes- og Grafningshreppur"
     ],
     "detail": {},
@@ -2696,8 +2698,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {
       "activityLevel": 2,
@@ -2806,7 +2808,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {
       "activityLevel": null,
@@ -2906,7 +2908,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Skaftárhreppur"
     ],
     "detail": {
@@ -2947,7 +2949,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Peninsula",
+      "Reykjanes",
       "Reykjanesbær"
     ],
     "detail": {},
@@ -3264,7 +3266,7 @@
     "duration": "Short",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 48
+      "amount": 47.25
     },
     "location": {
       "lat": "65.6308975",
@@ -3275,8 +3277,8 @@
     "website": "https://www.earthlagoon.is/",
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
-      "Skútustaðahreppur"
+      "North Iceland",
+      "Þingeyjarsveit"
     ],
     "detail": {
       "activityLevel": null,
@@ -3504,7 +3506,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing eystra"
     ],
     "detail": {
@@ -3572,7 +3574,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Bláskógabyggð"
     ],
     "detail": {},
@@ -3613,7 +3615,7 @@
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 132
+      "amount": 131.25
     },
     "location": {
       "lat": "65.0598369",
@@ -3624,7 +3626,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
+      "East Iceland",
       "Fjarðabyggð"
     ],
     "detail": {},
@@ -3731,7 +3733,7 @@
     "duration": "Short",
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 149
+      "amount": 146.56
     },
     "media": [
       {
@@ -3895,7 +3897,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
+      "North Iceland",
       "Þingeyjarsveit"
     ],
     "detail": {
@@ -3948,8 +3950,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {
       "activityLevel": 1,
@@ -4019,8 +4021,8 @@
     "website": "https://www.hertz.is/asasteinars-hertz/ ",
     "regionNames": [
       "Iceland",
-      "Southern Peninsula",
-      "Sandgerðisbær"
+      "Reykjanes",
+      "Suðurnesjabær"
     ],
     "detail": {},
     "media": [
@@ -4114,7 +4116,7 @@
     "duration": "Short",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 132
+      "amount": 131.25
     },
     "location": {
       "lat": "63.4431594",
@@ -4125,7 +4127,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Vestmannaeyjabær"
+      "South Iceland",
+      "Vestmannaeyjar"
     ],
     "detail": {
       "activityLevel": 1,
@@ -4187,7 +4190,7 @@
     "duration": "Medium",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 99
+      "amount": 98.7
     },
     "location": {
       "lat": "63.879078",
@@ -4198,8 +4201,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Peninsula",
-      "Grindavíkurbær"
+      "Reykjanes",
+      "Grindavík"
     ],
     "detail": {
       "activityLevel": 1,
@@ -4400,7 +4403,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
+      "North Iceland",
       "Norðurþing"
     ],
     "detail": {
@@ -4567,7 +4570,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing eystra"
     ],
     "detail": {},
@@ -4626,7 +4629,7 @@
     "duration": "Medium",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 132
+      "amount": 131.25
     },
     "location": {
       "lat": "66.0720214",
@@ -4638,7 +4641,7 @@
     "regionNames": [
       "Iceland",
       "Westfjords",
-      "Ísafjarðarbær"
+      "Ísafjörður"
     ],
     "detail": {
       "activityLevel": 1,
@@ -4772,7 +4775,7 @@
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 139
+      "amount": 138.6
     },
     "location": {
       "lat": "64.8604495",
@@ -4783,7 +4786,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Eyja- og Miklaholtshreppur"
     ],
     "detail": {},
@@ -4878,7 +4881,7 @@
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 14
+      "amount": 13.09
     },
     "media": [
       {
@@ -4935,7 +4938,7 @@
     "duration": "Long",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 368
+      "amount": 367.5
     },
     "location": {
       "lat": "63.879659",
@@ -4946,8 +4949,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Peninsula",
-      "Grindavíkurbær"
+      "Reykjanes",
+      "Grindavík"
     ],
     "detail": {
       "activityLevel": 1,
@@ -5616,8 +5619,8 @@
     "website": "https://www.bluelagoon.com/accommodation/silica-hotel",
     "regionNames": [
       "Iceland",
-      "Southern Peninsula",
-      "Grindavíkurbær"
+      "Reykjanes",
+      "Grindavík"
     ],
     "detail": {},
     "media": [
@@ -5754,7 +5757,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
+      "North Iceland",
       "Þingeyjarsveit"
     ],
     "detail": {},
@@ -5801,7 +5804,7 @@
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 219
+      "amount": 218.4
     },
     "location": {
       "lat": "66.148642",
@@ -5812,7 +5815,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
+      "North Iceland",
       "Fjallabyggð"
     ],
     "detail": {},
@@ -6221,7 +6224,7 @@
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 12
+      "amount": 11.72
     },
     "media": [
       {
@@ -6763,7 +6766,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {},
     "media": [
@@ -7218,7 +7221,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Peninsula",
+      "Reykjanes",
       "Reykjanesbær"
     ],
     "detail": {},
@@ -7289,7 +7292,7 @@
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 7
+      "amount": 6.72
     },
     "location": {
       "lat": "64.04127849999999",
@@ -7300,7 +7303,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Grímsnes- og Grafningshreppur"
     ],
     "detail": {
@@ -7345,7 +7348,7 @@
     "duration": "ExtremelyLong",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 578
+      "amount": 577.5
     },
     "media": [
       {
@@ -7961,7 +7964,7 @@
     "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Perlan museum is a great place to visit while in Reykjavik, especially for kids and rainy days. You can easily spend a few hours here. All of their exhibits are awesome, especially the artificial ice cave you can visit all year around. - If you're unable to visit any other ice cave in Iceland, come here!\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Plus, they also have a Northern Lights show in their planetarium included with your admission.\"}]}]}",
     "isOpen": true,
     "isSecret": false,
-    "isTopFavorited": true,
+    "isTopFavorited": false,
     "primaryCategory": "activity",
     "secondaryCategories": null,
     "categoryClass": {
@@ -7982,7 +7985,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {
       "activityLevel": 1,
@@ -8408,7 +8411,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 90
+      "amount": 89.25
     },
     "location": {
       "lat": "66.0462101",
@@ -8419,7 +8422,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
+      "North Iceland",
       "Norðurþing"
     ],
     "detail": {
@@ -8566,7 +8569,7 @@
     "duration": "Short",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 48
+      "amount": 47.25
     },
     "location": {
       "lat": "65.3029698",
@@ -8577,8 +8580,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Fljótsdalshérað"
+      "East Iceland",
+      "Múlaþing"
     ],
     "detail": {
       "activityLevel": 1,
@@ -8645,7 +8648,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Peninsula",
+      "Reykjanes",
       "Reykjanesbær"
     ],
     "detail": {},
@@ -8755,7 +8758,7 @@
     "regionNames": [
       "Iceland",
       "Westfjords",
-      "Ísafjarðarbær"
+      "Ísafjörður"
     ],
     "detail": {
       "activityLevel": 1,
@@ -9735,7 +9738,7 @@
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 19
+      "amount": 18.67
     },
     "media": [
       {
@@ -9891,7 +9894,7 @@
     "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"This glacier lagoon is just next to the main one (Jökulsárlon). It's a bit smaller which means it's possible to take a boat tour and get all the way to the edge of the glacier. It's a sharp edge where the glacier tongue meets the water and feed icebergs into the lagoon.\"}]}]}",
     "isOpen": false,
     "isSecret": true,
-    "isTopFavorited": false,
+    "isTopFavorited": true,
     "primaryCategory": "sightseeing",
     "secondaryCategories": null,
     "categoryClass": {
@@ -9899,6 +9902,23 @@
     },
     "duration": "ExtremelyShort",
     "estimatedPrice": null,
+    "location": {
+      "lat": "64.01861099999999",
+      "lng": "-16.38499999999999"
+    },
+    "locationName": "Fjallsárlón",
+    "address": null,
+    "website": null,
+    "regionNames": [
+      "Iceland",
+      "South Iceland",
+      "Hornafjörður"
+    ],
+    "detail": {
+      "activityLevel": 1,
+      "seasonality": "Summer",
+      "ageRequirement": "AllAges"
+    },
     "media": [
       {
         "__typename": "Image",
@@ -10298,7 +10318,7 @@
     "duration": "Short",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 22
+      "amount": 21.72
     },
     "media": [
       {
@@ -10409,7 +10429,7 @@
     "duration": "VeryShort",
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 19
+      "amount": 18.67
     },
     "media": [
       {
@@ -10490,7 +10510,7 @@
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 158
+      "amount": 157.5
     },
     "location": {
       "lat": "65.8434649",
@@ -10502,7 +10522,7 @@
     "regionNames": [
       "Iceland",
       "Westfjords",
-      "Súðavíkurhreppur"
+      "Súðavík"
     ],
     "detail": {},
     "media": [
@@ -10566,7 +10586,7 @@
     "duration": "Medium",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 74
+      "amount": 73.5
     },
     "location": {
       "lat": "63.86059400000001",
@@ -10577,8 +10597,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {
       "activityLevel": 1,
@@ -10735,7 +10755,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Hrunamannahreppur"
     ],
     "detail": {
@@ -10941,7 +10961,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Mýrdalshreppur"
     ],
     "detail": {},
@@ -11018,7 +11038,7 @@
     "regionNames": [
       "Iceland",
       "Westfjords",
-      "Ísafjarðarbær"
+      "Ísafjörður"
     ],
     "detail": {},
     "media": [
@@ -11118,7 +11138,7 @@
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 544
+      "amount": 543.9
     },
     "location": {
       "lat": "63.95417989999999",
@@ -11129,7 +11149,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing ytra"
     ],
     "detail": {},
@@ -11313,7 +11333,7 @@
     "regionNames": [
       "Iceland",
       "Westfjords",
-      "Ísafjarðarbær"
+      "Ísafjörður"
     ],
     "detail": {},
     "media": [
@@ -11468,8 +11488,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
-      "Stykkishólmsbær"
+      "West Iceland",
+      "Stykkishólmur"
     ],
     "detail": {
       "activityLevel": 1,
@@ -11507,7 +11527,7 @@
     "duration": "Short",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 24
+      "amount": 23.72
     },
     "media": [
       {
@@ -11694,7 +11714,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Grímsnes- og Grafningshreppur"
     ],
     "detail": {},
@@ -11767,7 +11787,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 405
+      "amount": 404.25
     },
     "location": {
       "lat": "63.8999153",
@@ -11778,8 +11798,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {},
     "media": [
@@ -11840,7 +11860,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {
       "activityLevel": null,
@@ -11904,7 +11924,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Bláskógabyggð"
     ],
     "detail": {
@@ -11963,8 +11983,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
-      "Hveragerðisbær"
+      "South Iceland",
+      "Hveragerði"
     ],
     "detail": {
       "activityLevel": null,
@@ -12202,7 +12222,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Vestmannaeyjabær"
+      "South Iceland",
+      "Vestmannaeyjar"
     ],
     "detail": {
       "activityLevel": null,
@@ -12311,7 +12332,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Bláskógabyggð"
     ],
     "detail": {},
@@ -12504,7 +12525,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
+      "North Iceland",
       "Eyjafjarðarsveit"
     ],
     "detail": {
@@ -12636,7 +12657,7 @@
     "duration": "Medium",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 137
+      "amount": 136.5
     },
     "location": {
       "lat": "64.2288584",
@@ -12647,7 +12668,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Bláskógabyggð"
     ],
     "detail": {
@@ -12805,7 +12826,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Snæfellsbær"
     ],
     "detail": {
@@ -13013,7 +13034,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {},
     "media": [
@@ -13156,7 +13177,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Mýrdalshreppur"
     ],
     "detail": {},
@@ -13257,7 +13278,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 239
+      "amount": 234.5
     },
     "location": {
       "lat": "64.1513058",
@@ -13269,7 +13290,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {},
     "media": [
@@ -13845,7 +13866,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Bláskógabyggð"
     ],
     "detail": {},
@@ -13912,7 +13933,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Flóahreppur"
     ],
     "detail": {},
@@ -13965,7 +13986,11 @@
     "locationName": "Hótel Flatey",
     "address": null,
     "website": null,
-    "regionNames": [],
+    "regionNames": [
+      "Iceland",
+      "Westfjords",
+      "Reykhólahreppur"
+    ],
     "detail": {},
     "media": [
       {
@@ -14016,7 +14041,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 298
+      "amount": 293.12
     },
     "location": {
       "lat": "65.0770261",
@@ -14027,8 +14052,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
-      "Stykkishólmsbær"
+      "West Iceland",
+      "Stykkishólmur"
     ],
     "detail": {},
     "media": [
@@ -14082,7 +14107,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Snæfellsbær"
     ],
     "detail": {},
@@ -14143,7 +14168,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing ytra"
     ],
     "detail": {},
@@ -14218,7 +14243,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Skaftárhreppur"
     ],
     "detail": {},
@@ -14267,7 +14292,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing ytra"
     ],
     "detail": {},
@@ -14322,7 +14347,7 @@
     "website": "https://panoramaglasslodge.com/",
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Hvalfjarðarsveit"
     ],
     "detail": {},
@@ -14384,7 +14409,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {
       "activityLevel": null,
@@ -14448,7 +14473,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Mýrdalshreppur"
     ],
     "detail": {
@@ -14493,7 +14518,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 191
+      "amount": 187.6
     },
     "location": {
       "lat": "63.992603",
@@ -14504,7 +14529,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing ytra"
     ],
     "detail": {},
@@ -14548,7 +14573,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {},
     "media": [
@@ -14770,7 +14795,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Grímsnes- og Grafningshreppur"
     ],
     "detail": {},
@@ -14825,8 +14850,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
-      "Hveragerðisbær"
+      "South Iceland",
+      "Hveragerði"
     ],
     "detail": {},
     "media": [
@@ -14970,8 +14995,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northwestern Region",
-      "Sveitarfélagið Skagafjörðu"
+      "North Iceland",
+      "Skagafjörður"
     ],
     "detail": {
       "activityLevel": 4,
@@ -15003,7 +15028,7 @@
     "duration": "Short",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 242
+      "amount": 241.5
     },
     "location": {
       "lat": "63.41907320000001",
@@ -15014,7 +15039,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Mýrdalshreppur"
     ],
     "detail": {
@@ -15079,8 +15104,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
-      "Skútustaðahreppur"
+      "North Iceland",
+      "Þingeyjarsveit"
     ],
     "detail": {},
     "media": [
@@ -15174,7 +15199,7 @@
     "duration": "VeryLong",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 263
+      "amount": 262.5
     },
     "location": {
       "lat": "63.63141280000001",
@@ -15185,7 +15210,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing eystra"
     ],
     "detail": {
@@ -15238,8 +15263,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {},
     "media": [
@@ -15287,8 +15312,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Fljótsdalshérað"
+      "East Iceland",
+      "Múlaþing"
     ],
     "detail": {},
     "media": [
@@ -15336,7 +15361,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
+      "North Iceland",
       "Norðurþing"
     ],
     "detail": {},
@@ -15391,8 +15416,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
-      "Skútustaðahreppur"
+      "North Iceland",
+      "Þingeyjarsveit"
     ],
     "detail": {},
     "media": [
@@ -15447,7 +15472,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {
       "activityLevel": null,
@@ -15487,7 +15512,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing eystra"
     ],
     "detail": {},
@@ -15543,7 +15568,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {
       "activityLevel": null,
@@ -15695,7 +15720,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Peninsula",
+      "Reykjanes",
       "Reykjanesbær"
     ],
     "detail": {},
@@ -16025,8 +16050,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {},
     "media": [
@@ -16076,7 +16101,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing eystra"
     ],
     "detail": {},
@@ -16221,8 +16246,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
-      "Akureyrarkaupstaður"
+      "North Iceland",
+      "Akureyri"
     ],
     "detail": {},
     "media": [
@@ -16265,7 +16290,7 @@
     "regionNames": [
       "Iceland",
       "Westfjords",
-      "Ísafjarðarbær"
+      "Ísafjörður"
     ],
     "detail": {},
     "media": [
@@ -16307,8 +16332,8 @@
     "website": "http://www.blabjorg.is/",
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Borgarfjarðarhreppur"
+      "East Iceland",
+      "Múlaþing"
     ],
     "detail": {},
     "media": [
@@ -16364,8 +16389,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Seyðisfjarðarkaupstaður"
+      "East Iceland",
+      "Múlaþing"
     ],
     "detail": {},
     "media": [
@@ -16527,7 +16552,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Mýrdalshreppur"
     ],
     "detail": {},
@@ -16570,8 +16595,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
-      "Sveitarfélagið Árborg"
+      "South Iceland",
+      "Árborg"
     ],
     "detail": {},
     "media": [
@@ -16703,7 +16728,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northwestern Region",
+      "North Iceland",
       "Húnaþing vestra"
     ],
     "detail": {},
@@ -16746,7 +16771,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Borgarbyggð"
     ],
     "detail": {},
@@ -16789,8 +16814,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {},
     "media": [
@@ -16832,7 +16857,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing eystra"
     ],
     "detail": {},
@@ -16924,7 +16949,7 @@
     "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Experience the awe-inspiring beauty of Iceland's Jökulsárlón Glacier Lagoon with a boat tour. From May to mid-November, hop aboard an amphibian boat to get up close and personal with the incredible icebergs and vast glacier lagoon. The amphibian boat tour lasts 35 minutes.\"}]}]}",
     "isOpen": true,
     "isSecret": false,
-    "isTopFavorited": false,
+    "isTopFavorited": true,
     "primaryCategory": "tours",
     "secondaryCategories": null,
     "categoryClass": {
@@ -16941,8 +16966,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {
       "activityLevel": null,
@@ -17012,7 +17037,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Borgarbyggð"
     ],
     "detail": {
@@ -17089,7 +17114,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Borgarbyggð"
     ],
     "detail": {
@@ -17136,7 +17161,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Borgarbyggð"
     ],
     "detail": {
@@ -17247,7 +17272,7 @@
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 23
+      "amount": 22.72
     },
     "location": {
       "lat": "64.2138157",
@@ -17258,7 +17283,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Bláskógabyggð"
     ],
     "detail": {
@@ -17365,7 +17390,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing eystra"
     ],
     "detail": {},
@@ -17468,7 +17493,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Borgarbyggð"
     ],
     "detail": {
@@ -17575,8 +17600,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Djúpavogshreppur"
+      "East Iceland",
+      "Múlaþing"
     ],
     "detail": {},
     "media": [
@@ -17618,7 +17643,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Mýrdalshreppur"
     ],
     "detail": {},
@@ -17775,8 +17800,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
-      "Skútustaðahreppur"
+      "North Iceland",
+      "Þingeyjarsveit"
     ],
     "detail": {},
     "media": [
@@ -18119,7 +18144,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {
       "activityLevel": null,
@@ -18162,6 +18187,23 @@
     },
     "duration": "Short",
     "estimatedPrice": null,
+    "location": {
+      "lat": "64.1485594",
+      "lng": "-21.9358427"
+    },
+    "locationName": "The Icelandic Phallological Museum",
+    "address": null,
+    "website": "http://www.phallus.is/",
+    "regionNames": [
+      "Iceland",
+      "Capital Region",
+      "Reykjavík"
+    ],
+    "detail": {
+      "activityLevel": null,
+      "seasonality": "AllSeasons",
+      "ageRequirement": "AllAges"
+    },
     "media": [
       {
         "__typename": "Image",
@@ -18531,8 +18573,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Eastern Region",
-      "Sveitarfélagið Hornafjörðu"
+      "South Iceland",
+      "Hornafjörður"
     ],
     "detail": {},
     "media": [
@@ -18730,7 +18772,7 @@
     "website": "http://www.blomasetrid.is/",
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Borgarbyggð"
     ],
     "detail": {
@@ -18777,7 +18819,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Borgarbyggð"
     ],
     "detail": {},
@@ -18940,7 +18982,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
+      "West Iceland",
       "Snæfellsbær"
     ],
     "detail": {},
@@ -19103,8 +19145,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
-      "Stykkishólmsbær"
+      "West Iceland",
+      "Stykkishólmur"
     ],
     "detail": {},
     "media": [
@@ -19219,8 +19261,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Western Region",
-      "Stykkishólmsbær"
+      "West Iceland",
+      "Stykkishólmur"
     ],
     "detail": {},
     "media": [
@@ -19340,8 +19382,8 @@
     "website": "http://hotelairport.is/",
     "regionNames": [
       "Iceland",
-      "Southern Peninsula",
-      "Sandgerðisbær"
+      "Reykjanes",
+      "Suðurnesjabær"
     ],
     "detail": {},
     "media": [
@@ -19593,7 +19635,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
+      "North Iceland",
       "Norðurþing"
     ],
     "detail": {},
@@ -19877,7 +19919,7 @@
     "regionNames": [
       "Iceland",
       "Capital Region",
-      "Reykjavíkurborg"
+      "Reykjavík"
     ],
     "detail": {
       "activityLevel": null,
@@ -20329,7 +20371,8 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Vestmannaeyjabær"
+      "South Iceland",
+      "Vestmannaeyjar"
     ],
     "detail": {},
     "media": [
@@ -20517,8 +20560,8 @@
     "website": "http://www.specialtours.is/",
     "regionNames": [
       "Iceland",
-      "Northeastern Region",
-      "Akureyrarkaupstaður"
+      "North Iceland",
+      "Akureyri"
     ],
     "detail": {
       "activityLevel": null,
@@ -20560,8 +20603,8 @@
     "website": "https://riding.is/riding/#short",
     "regionNames": [
       "Iceland",
-      "Northwestern Region",
-      "Sveitarfélagið Skagafjörðu"
+      "North Iceland",
+      "Skagafjörður"
     ],
     "detail": {
       "activityLevel": null,
@@ -21117,7 +21160,7 @@
     "website": "https://oodheklahorizon.is/",
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing ytra"
     ],
     "detail": {},
@@ -21352,7 +21395,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Northwestern Region",
+      "North Iceland",
       "Húnaþing vestra"
     ],
     "detail": {},
@@ -21401,7 +21444,7 @@
     "website": null,
     "regionNames": [
       "Iceland",
-      "Southern Region",
+      "South Iceland",
       "Rangárþing eystra"
     ],
     "detail": {},
