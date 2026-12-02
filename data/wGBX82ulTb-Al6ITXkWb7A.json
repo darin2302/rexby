@@ -25,7 +25,7 @@
     "website": "https://www.vodopadskakavitsa.bgsait.com/",
     "regionNames": [
       "Bulgaria",
-      "Kyustendil",
+      "Rila-Pirin",
       "Sapareva Banya"
     ],
     "detail": {
@@ -93,7 +93,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -108,7 +110,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Lovech",
+      "Balkan Mountains",
       "Yablanitsa"
     ],
     "detail": {
@@ -173,7 +175,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Smolyan",
+      "Rhodopes",
       "Banite"
     ],
     "detail": {
@@ -211,7 +213,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -226,8 +230,8 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Blagoevgrad",
-      "Sandanski"
+      "Rila-Pirin",
+      "Bansko"
     ],
     "detail": {
       "activityLevel": null,
@@ -270,7 +274,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -285,7 +291,7 @@
     "website": "https://new.adventure-bg.com/nad-belogradchishkite-skali/",
     "regionNames": [
       "Bulgaria",
-      "Vidin",
+      "Danube Region",
       "Belogradchik"
     ],
     "detail": {
@@ -362,7 +368,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Lovech",
+      "Balkan Mountains",
       "Letnitsa"
     ],
     "detail": {
@@ -424,7 +430,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "campsite",
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -439,8 +449,8 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Plovdiv",
-      "Karlovo"
+      "Balkan Mountains",
+      "Teteven"
     ],
     "detail": {
       "activityLevel": 4,
@@ -491,7 +501,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "villa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -506,7 +519,7 @@
     "website": "http://balkanskapanorama.com/",
     "regionNames": [
       "Bulgaria",
-      "Lovech",
+      "Balkan Mountains",
       "Troyan"
     ],
     "detail": {},
@@ -576,7 +589,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -591,7 +606,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Dobrich",
+      "Northern Black Sea Coast",
       "Shabla"
     ],
     "detail": {
@@ -644,7 +659,7 @@
     "website": "http://www.oldplovdiv.bg/",
     "regionNames": [
       "Bulgaria",
-      "Plovdiv",
+      "Thrace",
       "Plovdiv"
     ],
     "detail": {
@@ -708,7 +723,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "historic",
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -723,7 +742,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Smolyan",
+      "Rhodopes",
       "Smolyan"
     ],
     "detail": {
@@ -761,7 +780,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -776,7 +798,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Smolyan",
+      "Rhodopes",
       "Smolyan"
     ],
     "detail": {
@@ -839,10 +861,13 @@
     "isOpen": true,
     "isSecret": false,
     "isTopFavorited": false,
-    "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "primaryCategory": "campsite",
+    "secondaryCategories": [
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
-      "name": "Experience"
+      "name": "Stay"
     },
     "duration": "Long",
     "estimatedPrice": null,
@@ -855,14 +880,10 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Stara Zagora",
-      "Pavel Banya"
+      "Balkan Mountains",
+      "Sevlievo"
     ],
-    "detail": {
-      "activityLevel": null,
-      "seasonality": "AllSeasons",
-      "ageRequirement": "AllAges"
-    },
+    "detail": {},
     "media": [
       {
         "__typename": "Image",
@@ -905,7 +926,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -920,7 +944,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Blagoevgrad",
+      "Rila-Pirin",
       "Sandanski"
     ],
     "detail": {
@@ -964,7 +988,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -979,7 +1006,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Vratsa",
+      "Danube Region",
       "Mezdra"
     ],
     "detail": {
@@ -1031,7 +1058,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1070,7 +1100,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1118,7 +1150,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1133,7 +1168,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Smolyan",
+      "Rhodopes",
       "Smolyan"
     ],
     "detail": {
@@ -1177,7 +1212,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1192,7 +1230,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Smolyan",
+      "Rhodopes",
       "Borino"
     ],
     "detail": {
@@ -1254,7 +1292,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1269,7 +1309,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Blagoevgrad",
+      "Rila-Pirin",
       "Bansko"
     ],
     "detail": {
@@ -1383,7 +1423,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "campsite",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1398,7 +1441,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Sofia",
+      "Sofia Region",
       "Samokov"
     ],
     "detail": {
@@ -1454,7 +1497,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1484,7 +1530,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1526,7 +1575,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1606,7 +1658,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1621,7 +1676,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Blagoevgrad",
+      "Rila-Pirin",
       "Kresna"
     ],
     "detail": {
@@ -1685,7 +1740,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1733,7 +1791,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "historic",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1872,7 +1934,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Sofia",
+      "Sofia Region",
       "Svoge"
     ],
     "detail": {
@@ -1916,7 +1978,12 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture",
+      "sightseeing",
+      "park",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1967,7 +2034,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "historic",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1982,7 +2052,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Stara Zagora",
+      "Rose Valley",
       "Kazanlak"
     ],
     "detail": {
@@ -2014,7 +2084,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2029,8 +2101,8 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Kyustendil",
-      "Rila"
+      "Sofia Region",
+      "Samokov"
     ],
     "detail": {
       "activityLevel": 3,
@@ -2067,7 +2139,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2114,7 +2188,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "campsite"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2150,7 +2227,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2165,7 +2245,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Gabrovo",
+      "Balkan Mountains",
       "Sevlievo"
     ],
     "detail": {
@@ -2233,7 +2313,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2299,7 +2381,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2335,7 +2420,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "historic"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2383,7 +2471,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2437,7 +2528,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2479,7 +2572,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2559,7 +2655,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
+    "primaryCategory": "sightseeing",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -2601,7 +2697,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
+    "primaryCategory": "sightseeing",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -2679,8 +2775,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "primaryCategory": "sightseeing",
+    "secondaryCategories": [
+      "historic"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2704,7 +2802,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2719,7 +2819,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Blagoevgrad",
+      "Rila-Pirin",
       "Kresna"
     ],
     "detail": {
@@ -2789,7 +2889,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2831,7 +2934,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2884,7 +2990,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2955,7 +3064,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Varna",
+      "Northern Black Sea Coast",
       "Suvorovo"
     ],
     "detail": {
@@ -2993,7 +3102,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "campsite",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3041,7 +3153,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3107,7 +3222,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3137,7 +3254,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3215,7 +3334,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "beach",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3271,7 +3392,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3307,7 +3430,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3322,7 +3448,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Kyustendil",
+      "Rila-Pirin",
       "Rila"
     ],
     "detail": {
@@ -3360,7 +3486,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3424,7 +3552,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3499,7 +3629,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Sofia",
+      "Sofia Region",
       "Samokov"
     ],
     "detail": {},
@@ -3545,7 +3675,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "villa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel",
+      "activity",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -3560,7 +3694,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Smolyan",
+      "Rhodopes",
       "Smolyan"
     ],
     "detail": {},
@@ -3630,7 +3764,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3666,7 +3802,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "historic",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3708,7 +3848,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "car_rental",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3814,7 +3958,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3900,16 +4047,31 @@
     "title": "Обстановка, като от филма Хобит",
     "slug": "obstanovka-kato-ot-filma-hobit",
     "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"🚗 Паркира се точно до къщичките\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Едната къщичка е с естествено зелен покрив, стигащ до земята. На входа те посрещат животни, изработени от дърво, книга с похвали и удобна дървена маса, на която да се настаниш, описвайки възхищението си от мястото. 📖\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"От задната страна на този дом има и зимна градина.\\nВ двора са разположени още две каменни къщи, басейн и мини градинка с истински плодове и зеленчуци. 🍏\"}]}]}",
-    "isOpen": false,
-    "isSecret": true,
+    "isOpen": true,
+    "isSecret": false,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "primaryCategory": "hotel",
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
-      "name": "Experience"
+      "name": "Stay"
     },
     "duration": "ExtremelyShort",
     "estimatedPrice": null,
+    "location": {
+      "lat": "43.1992703",
+      "lng": "24.0678204"
+    },
+    "locationName": "Каменните къщи в Луковид",
+    "address": null,
+    "website": null,
+    "regionNames": [
+      "Bulgaria",
+      "Balkan Mountains",
+      "Lukovit"
+    ],
+    "detail": {},
     "media": [
       {
         "__typename": "Image",
@@ -3958,7 +4120,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "historic",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4018,7 +4183,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4074,7 +4242,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "beach",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4110,7 +4280,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "beach",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4158,7 +4330,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4216,7 +4390,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4248,7 +4425,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4295,7 +4475,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4331,7 +4513,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4367,7 +4551,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4420,8 +4607,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "primaryCategory": "park",
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4579,7 +4768,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "winery"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -4632,8 +4823,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "primaryCategory": "park",
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4708,7 +4901,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4753,7 +4948,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4810,7 +5008,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture",
+      "museum"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4849,7 +5051,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4900,7 +5105,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4951,7 +5159,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4995,7 +5207,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
+    "primaryCategory": "museum",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -5122,7 +5334,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5161,7 +5376,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5215,7 +5432,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5257,7 +5476,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5287,7 +5508,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -5323,7 +5546,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5365,7 +5591,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5407,7 +5636,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5454,7 +5685,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
+    "primaryCategory": "sightseeing",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -5484,7 +5715,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
+    "primaryCategory": "sightseeing",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -5569,7 +5800,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "activity",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5610,7 +5845,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
+    "primaryCategory": "sightseeing",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -5643,7 +5878,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5679,7 +5916,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5715,7 +5954,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5745,7 +5986,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "historic",
+      "culture",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5790,7 +6035,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "museum"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5877,7 +6124,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "historic",
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5983,7 +6234,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6019,7 +6272,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6055,7 +6310,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "park",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6086,8 +6344,11 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "primaryCategory": "historic",
+    "secondaryCategories": [
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6135,7 +6396,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "campsite"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6210,7 +6474,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Varna",
+      "Northern Black Sea Coast",
       "Varna"
     ],
     "detail": {
@@ -6256,7 +6520,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6298,7 +6564,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6337,7 +6606,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6369,7 +6640,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture",
+      "museum"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6426,7 +6701,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6531,7 +6809,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6567,7 +6847,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6649,7 +6931,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6684,8 +6968,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "primaryCategory": "sightseeing",
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6733,7 +7019,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "historic",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6787,7 +7076,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6841,7 +7132,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "waterfall"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6883,7 +7177,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6931,7 +7228,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7033,7 +7333,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7089,7 +7392,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7121,7 +7426,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7178,7 +7486,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7223,7 +7533,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "waterfall"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7271,7 +7584,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7360,7 +7675,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7392,7 +7710,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "museum"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7440,7 +7760,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7476,7 +7798,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7514,7 +7839,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7538,7 +7866,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7574,7 +7904,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7616,7 +7948,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7672,7 +8006,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7696,7 +8032,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7727,8 +8065,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "park",
-    "secondaryCategories": null,
+    "primaryCategory": "wildlife",
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7841,7 +8181,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7921,8 +8263,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "park",
-    "secondaryCategories": null,
+    "primaryCategory": "wildlife",
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7970,7 +8314,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "campsite"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8024,7 +8370,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8066,7 +8414,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8134,7 +8485,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8196,7 +8549,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "park",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8280,7 +8635,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8318,7 +8676,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8362,7 +8723,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "waterfall",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8400,7 +8764,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8448,7 +8814,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8493,7 +8862,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8538,7 +8910,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8628,7 +9003,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8679,7 +9057,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture",
+      "historic"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8723,7 +9104,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8799,7 +9183,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8858,10 +9245,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "sightseeing",
+    "primaryCategory": "campsite",
     "secondaryCategories": null,
     "categoryClass": {
-      "name": "Experience"
+      "name": "Stay"
     },
     "duration": "ExtremelyShort",
     "estimatedPrice": null,
@@ -8907,7 +9294,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8951,7 +9341,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9073,7 +9466,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9158,8 +9554,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "park",
-    "secondaryCategories": null,
+    "primaryCategory": "wildlife",
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9282,7 +9680,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9300,7 +9701,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Dobrich",
+      "Northern Black Sea Coast",
       "Kavarna"
     ],
     "detail": {
@@ -9337,8 +9738,11 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "primaryCategory": "beach",
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9386,7 +9790,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture",
+      "park"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9431,7 +9839,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9479,7 +9889,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "park"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9515,7 +9928,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9545,7 +9961,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9575,7 +9994,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9664,8 +10085,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "primaryCategory": "area",
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9707,7 +10130,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9752,7 +10178,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9824,7 +10253,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "historic"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9866,7 +10298,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9905,7 +10339,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9980,7 +10417,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "historic"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10031,7 +10470,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10111,7 +10552,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10153,7 +10596,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10192,7 +10638,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10222,7 +10670,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10285,7 +10735,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10408,7 +10860,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "tours",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10465,7 +10920,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10515,8 +10974,11 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "park",
-    "secondaryCategories": null,
+    "primaryCategory": "photospot",
+    "secondaryCategories": [
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10564,7 +11026,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "wildlife"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10603,7 +11067,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10680,7 +11147,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "activity",
+      "campsite"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10719,7 +11190,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10791,7 +11264,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10833,7 +11308,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "bakery",
+      "cafe"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -10872,7 +11350,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10914,7 +11395,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10929,8 +11413,8 @@
     "website": "http://sofiagraffititour.com/",
     "regionNames": [
       "Bulgaria",
-      "Sofia City",
-      "Stolichna"
+      "Sofia Region",
+      "Sofia"
     ],
     "detail": {
       "activityLevel": null,
@@ -10979,7 +11463,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11039,7 +11525,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11075,7 +11564,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "museum",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11117,7 +11609,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11177,7 +11672,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11225,7 +11722,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11240,8 +11740,8 @@
     "website": "http://www.cathedral.bg/",
     "regionNames": [
       "Bulgaria",
-      "Sofia City",
-      "Stolichna"
+      "Sofia Region",
+      "Sofia"
     ],
     "detail": {
       "activityLevel": null,
@@ -11278,7 +11778,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11308,7 +11810,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11362,7 +11866,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11416,7 +11922,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture",
+      "park"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11446,7 +11955,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11485,7 +11997,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11595,7 +12109,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11637,7 +12155,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "museum"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11682,7 +12203,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "museum"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11733,7 +12256,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11763,7 +12288,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11793,7 +12321,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11880,7 +12411,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "historic"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11934,7 +12468,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11964,7 +12501,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11987,7 +12526,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "park",
+    "primaryCategory": "sightseeing",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -12024,7 +12563,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12060,7 +12601,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12107,7 +12650,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12149,7 +12695,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12190,7 +12738,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
+    "primaryCategory": "hike",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -12314,8 +12862,8 @@
     "website": "https://oborishte63.com/",
     "regionNames": [
       "Bulgaria",
-      "Sofia City",
-      "Stolichna"
+      "Sofia Region",
+      "Sofia"
     ],
     "detail": {},
     "media": [
@@ -12374,7 +12922,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12412,7 +12963,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "villa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -12427,7 +12981,7 @@
     "website": "https://www.solisthermalvillas.com/",
     "regionNames": [
       "Bulgaria",
-      "Blagoevgrad",
+      "Rila-Pirin",
       "Razlog"
     ],
     "detail": {},
@@ -12485,7 +13039,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -12500,7 +13056,7 @@
     "website": "https://pavelbanyagrand.com/",
     "regionNames": [
       "Bulgaria",
-      "Stara Zagora",
+      "Rose Valley",
       "Pavel Banya"
     ],
     "detail": {},
@@ -12570,7 +13126,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "sightseeing",
+      "car_rental"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12618,7 +13178,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12659,7 +13222,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "sightseeing",
+    "primaryCategory": "beach",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -12744,7 +13307,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12786,7 +13353,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12822,7 +13391,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12858,7 +13429,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -12873,7 +13446,7 @@
     "website": "http://royalvalentinacastle.com/",
     "regionNames": [
       "Bulgaria",
-      "Blagoevgrad",
+      "Rila-Pirin",
       "Garmen"
     ],
     "detail": {},
@@ -13205,7 +13778,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -13220,7 +13795,7 @@
     "website": "https://hotelkatarino.com/",
     "regionNames": [
       "Bulgaria",
-      "Blagoevgrad",
+      "Rila-Pirin",
       "Razlog"
     ],
     "detail": {},
@@ -13272,7 +13847,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "area"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -13359,7 +13937,7 @@
     "website": "https://belenskimost.com/",
     "regionNames": [
       "Bulgaria",
-      "Ruse",
+      "Danube Region",
       "Byala"
     ],
     "detail": {
@@ -13429,7 +14007,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "museum",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -13444,7 +14024,7 @@
     "website": "https://www.facebook.com/waxmuseumbyala",
     "regionNames": [
       "Bulgaria",
-      "Ruse",
+      "Danube Region",
       "Byala"
     ],
     "detail": {
@@ -13481,7 +14061,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
+    "primaryCategory": "area",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -13547,9 +14127,9 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "hike",
+    "primaryCategory": "waterfall",
     "secondaryCategories": [
-      "activity"
+      "hike"
     ],
     "categoryClass": {
       "name": "Experience"
@@ -13655,8 +14235,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "primaryCategory": "area",
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -13694,7 +14276,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -13709,7 +14293,7 @@
     "website": "http://watersidecomplex.bg/",
     "regionNames": [
       "Bulgaria",
-      "Blagoevgrad",
+      "Rila-Pirin",
       "Garmen"
     ],
     "detail": {},
@@ -13789,7 +14373,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -13804,7 +14390,7 @@
     "website": "http://villaappia.bg/",
     "regionNames": [
       "Bulgaria",
-      "Stara Zagora",
+      "Rose Valley",
       "Bratya Daskalovi"
     ],
     "detail": {},
@@ -13877,7 +14463,7 @@
     "website": "http://www.villarustic.eu/",
     "regionNames": [
       "Bulgaria",
-      "Kyustendil",
+      "Rila-Pirin",
       "Kyustendil"
     ],
     "detail": {},
@@ -13985,7 +14571,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "historic",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14039,7 +14628,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "museum",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14165,7 +14756,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "museum",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop",
+      "cafe"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14315,7 +14909,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "museum",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "historic",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14357,7 +14954,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "historic",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14405,7 +15005,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14555,7 +15157,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "museum",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14623,7 +15228,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "public_transport",
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14695,7 +15304,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "historic",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "museum",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14710,7 +15323,7 @@
     "website": null,
     "regionNames": [
       "Bulgaria",
-      "Plovdiv",
+      "Thrace",
       "Plovdiv"
     ],
     "detail": {
@@ -14796,7 +15409,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14880,7 +15496,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "cafe",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "winery",
+      "shop"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -14940,7 +15559,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "historic",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14955,7 +15577,7 @@
     "website": "https://www.troyanmonastery.com/programa-otbelyazvane-na-praznika-uspenie-bogorodichno-2025/",
     "regionNames": [
       "Bulgaria",
-      "Lovech",
+      "Balkan Mountains",
       "Troyan"
     ],
     "detail": {
@@ -15059,7 +15681,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "campsite",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -15074,7 +15699,7 @@
     "website": "https://www.bebeka.bg/",
     "regionNames": [
       "Bulgaria",
-      "Vidin",
+      "Danube Region",
       "Belogradchik"
     ],
     "detail": {},
@@ -15120,7 +15745,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "winery",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -15135,7 +15763,7 @@
     "website": "https://katarzyna.bg/",
     "regionNames": [
       "Bulgaria",
-      "Haskovo",
+      "Thrace",
       "Svilengrad"
     ],
     "detail": {
@@ -15239,7 +15867,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hostel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "campsite",
+      "hotel",
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -15254,8 +15886,8 @@
     "website": "http://www.kukerbg.com/",
     "regionNames": [
       "Bulgaria",
-      "Sofia City",
-      "Stolichna"
+      "Sofia Region",
+      "Sofia"
     ],
     "detail": {},
     "media": [
@@ -15326,7 +15958,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "villa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel",
+      "spa",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -15341,7 +15977,7 @@
     "website": "https://nomad-retreat.com/?fbclid=PAQ0xDSwL5YANleHRuA2FlbQIxMQABp1sM7Angn0g1hfEQ03BTF0tg18DmpXrl4SdWKUnSe7eQpjV3R_9-uR1oHEOC_aem_yND9pm1vDcXIPqFhf8TrSQ",
     "regionNames": [
       "Bulgaria",
-      "Sofia",
+      "Sofia Region",
       "Samokov"
     ],
     "detail": {},
@@ -15425,7 +16061,12 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "winery",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop",
+      "hotel",
+      "restaurant",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -15440,7 +16081,7 @@
     "website": "http://copsa.bg/",
     "regionNames": [
       "Bulgaria",
-      "Plovdiv",
+      "Thrace",
       "Karlovo"
     ],
     "detail": {
@@ -15510,7 +16151,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "villa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel",
+      "spa",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -15525,7 +16170,7 @@
     "website": "http://foresthouses.eu/",
     "regionNames": [
       "Bulgaria",
-      "Sofia",
+      "Sofia Region",
       "Godech"
     ],
     "detail": {},
@@ -15583,7 +16228,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "villa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -15598,7 +16246,7 @@
     "website": "https://omayavillage.com/",
     "regionNames": [
       "Bulgaria",
-      "Blagoevgrad",
+      "Rila-Pirin",
       "Hadzhidimovo"
     ],
     "detail": {},
@@ -15692,7 +16340,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "villa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa",
+      "hotel",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -15707,7 +16359,7 @@
     "website": "https://liam-recommends.com/vila-morava-bulgaria",
     "regionNames": [
       "Bulgaria",
-      "Smolyan",
+      "Rhodopes",
       "Smolyan"
     ],
     "detail": {},
@@ -15771,7 +16423,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "homes",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -15786,7 +16441,7 @@
     "website": "https://ourplacezornitsa.bg/",
     "regionNames": [
       "Bulgaria",
-      "Smolyan",
+      "Rhodopes",
       "Chepelare"
     ],
     "detail": {},
@@ -15901,7 +16556,7 @@
     "website": "https://hotelgela.com/",
     "regionNames": [
       "Bulgaria",
-      "Smolyan",
+      "Rhodopes",
       "Smolyan"
     ],
     "detail": {},
@@ -15989,7 +16644,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -16004,7 +16661,7 @@
     "website": "https://dengri.bg/",
     "regionNames": [
       "Bulgaria",
-      "Pazardzhik",
+      "Thrace",
       "Velingrad"
     ],
     "detail": {},
@@ -16110,7 +16767,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "campsite"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -16125,7 +16784,7 @@
     "website": "https://cobcampclub.com/",
     "regionNames": [
       "Bulgaria",
-      "Pazardzhik",
+      "Thrace",
       "Belovo"
     ],
     "detail": {},
@@ -16231,7 +16890,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "museum",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -16316,7 +16978,7 @@
     "website": "https://rilalakes.bg/",
     "regionNames": [
       "Bulgaria",
-      "Kyustendil",
+      "Rila-Pirin",
       "Sapareva Banya"
     ],
     "detail": {},

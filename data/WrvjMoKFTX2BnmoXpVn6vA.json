@@ -8,7 +8,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -167,7 +170,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hot_spring",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -304,7 +310,9 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -368,7 +376,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "hike",
+      "wildlife"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -469,7 +481,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "hot_spring"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -548,7 +563,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -866,7 +884,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "wildlife",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1062,7 +1083,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1152,7 +1175,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1220,7 +1245,12 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "waterfall",
+      "activity",
+      "sightseeing",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1383,7 +1413,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1425,7 +1457,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1509,7 +1544,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "EUR",
-      "amount": 147
+      "amount": 154.35
     },
     "location": {
       "lat": "63.9906293",
@@ -1600,7 +1635,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1630,7 +1668,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1689,8 +1729,13 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "primaryCategory": "hot_spring",
+    "secondaryCategories": [
+      "sightseeing",
+      "activity",
+      "hike",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -1726,7 +1771,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2050,7 +2097,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2150,7 +2199,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2197,7 +2250,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2311,7 +2367,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2373,7 +2432,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -2446,7 +2507,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2500,7 +2564,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2530,7 +2596,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2608,7 +2677,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa",
+      "hot_spring"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2680,7 +2752,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2747,8 +2821,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "primaryCategory": "waterfall",
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -2995,7 +3071,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "waterfall",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3051,7 +3131,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3173,7 +3255,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3259,7 +3343,10 @@
     "isSecret": true,
     "isTopFavorited": true,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hot_spring",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3309,7 +3396,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3399,7 +3489,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "photospot",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3491,7 +3585,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3608,7 +3706,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -3684,7 +3784,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3726,14 +3828,16 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
     "duration": "Short",
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 146.56
+      "amount": 142.77
     },
     "media": [
       {
@@ -3753,7 +3857,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3813,7 +3920,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3849,7 +3958,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3879,7 +3990,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -3935,7 +4048,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4079,7 +4195,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4109,7 +4227,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "tours",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4183,7 +4304,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "hot_spring"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4265,7 +4389,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4385,7 +4512,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "hot_spring"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4441,7 +4571,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4555,7 +4687,9 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -4622,7 +4756,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "car_rental",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4672,7 +4810,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4744,7 +4884,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4768,7 +4911,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes",
+      "hot_spring"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -4874,14 +5020,16 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 13.09
+      "amount": 12.75
     },
     "media": [
       {
@@ -4907,7 +5055,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -4931,7 +5082,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel",
+      "activity",
+      "hot_spring"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5005,7 +5160,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5041,7 +5199,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5217,7 +5378,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5247,7 +5411,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5277,7 +5444,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5307,7 +5477,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5390,8 +5562,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "primaryCategory": "sightseeing",
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5414,8 +5588,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "primaryCategory": "area",
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5523,7 +5699,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5559,7 +5738,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5601,7 +5782,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa",
+      "hot_spring",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -5659,7 +5844,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -5739,7 +5926,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "campsite"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -5843,7 +6032,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6013,7 +6205,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6067,7 +6261,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6181,7 +6378,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6216,7 +6416,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
+    "primaryCategory": "sightseeing",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -6244,7 +6444,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "waterfall",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6294,7 +6497,13 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "spa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hot_spring",
+      "activity",
+      "hotel",
+      "beach",
+      "health_club"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6347,7 +6556,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "historic",
+      "culture",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6407,7 +6620,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6469,7 +6685,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "area"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6583,7 +6801,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hot_spring"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6607,7 +6827,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6655,7 +6877,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6691,7 +6915,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6747,7 +6975,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -6793,7 +7023,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hot_spring"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6829,7 +7061,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6877,7 +7111,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6919,7 +7155,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -6969,7 +7207,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7005,7 +7245,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7053,7 +7296,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7077,7 +7323,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7113,7 +7361,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7137,7 +7387,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7203,7 +7455,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -7260,8 +7514,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "primaryCategory": "beach",
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7285,7 +7541,9 @@
     "isSecret": true,
     "isTopFavorited": true,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7341,7 +7599,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "activity",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7368,7 +7630,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7512,7 +7777,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "activity",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7596,7 +7865,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7686,7 +7958,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7710,7 +7984,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7746,7 +8023,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7816,7 +8096,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -7912,7 +8194,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "campsite",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -7965,8 +8250,11 @@
     "isOpen": true,
     "isSecret": false,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "primaryCategory": "museum",
+    "secondaryCategories": [
+      "sightseeing",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8009,8 +8297,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "primaryCategory": "activity",
+    "secondaryCategories": [
+      "wildlife"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8046,7 +8336,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8081,7 +8374,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
+    "primaryCategory": "area",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -8264,7 +8557,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "wildlife"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8312,7 +8608,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8368,7 +8666,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8404,7 +8705,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "wildlife"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8562,7 +8866,11 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "hot_spring",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8606,7 +8914,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8630,7 +8940,9 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -8694,7 +9006,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8742,7 +9056,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8819,7 +9136,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "public_transport"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8904,8 +9223,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "primaryCategory": "waterfall",
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -8947,7 +9268,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "activity",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9063,7 +9388,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9093,7 +9421,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9159,7 +9489,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9221,7 +9553,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9257,7 +9591,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9347,7 +9683,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "campsite",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -9389,7 +9727,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9431,7 +9771,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9509,7 +9852,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9611,7 +9957,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9731,14 +10080,17 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "cafe",
+      "bakery"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
     "duration": "ExtremelyShort",
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 18.67
+      "amount": 18.19
     },
     "media": [
       {
@@ -9769,7 +10121,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
+    "primaryCategory": "area",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -9842,7 +10194,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9896,7 +10250,10 @@
     "isSecret": true,
     "isTopFavorited": true,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -9961,7 +10318,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10009,7 +10368,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10051,7 +10413,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10153,7 +10517,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10183,7 +10549,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10261,7 +10629,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "area",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10311,7 +10682,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "winery"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -10386,7 +10759,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10422,14 +10797,18 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
     "duration": "VeryShort",
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 18.67
+      "amount": 18.19
     },
     "media": [
       {
@@ -10461,7 +10840,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10503,7 +10884,9 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -10579,7 +10962,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "tours",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10694,8 +11081,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "primaryCategory": "sightseeing",
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10737,7 +11126,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10853,7 +11245,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -10877,7 +11271,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11131,7 +11528,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -11266,7 +11665,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11290,7 +11692,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11314,7 +11719,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -11396,7 +11803,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11446,7 +11855,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "campsite",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -11470,7 +11881,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "tours",
+      "car_rental"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11520,7 +11934,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hot_spring",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11561,7 +11978,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11675,7 +12095,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11699,7 +12121,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -11844,7 +12268,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11884,8 +12310,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "primaryCategory": "shop",
+    "secondaryCategories": [
+      "area"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -11909,7 +12337,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "spa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "hot_spring"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12027,7 +12458,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "spa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12063,7 +12496,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "beach",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "hot_spring",
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12207,7 +12644,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12272,7 +12711,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "winery",
+      "shop"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -12366,7 +12808,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike",
+      "sightseeing",
+      "waterfall"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12414,7 +12860,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "winery",
+      "bar"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -12456,7 +12905,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12480,7 +12931,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "bakery",
+      "cafe"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -12510,7 +12964,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "spa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hot_spring",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12595,7 +13052,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "spa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hot_spring",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12649,8 +13109,11 @@
     "isOpen": true,
     "isSecret": false,
     "isTopFavorited": false,
-    "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "primaryCategory": "activity",
+    "secondaryCategories": [
+      "sightseeing",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12711,8 +13174,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "cafe",
-    "secondaryCategories": null,
+    "primaryCategory": "bakery",
+    "secondaryCategories": [
+      "shop"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -12754,7 +13219,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12808,7 +13276,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "wildlife",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12864,7 +13336,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12908,7 +13382,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12932,7 +13409,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12964,7 +13444,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -12994,7 +13476,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -13123,7 +13608,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -13278,7 +13765,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 234.5
+      "amount": 228.43
     },
     "location": {
       "lat": "64.1513058",
@@ -13502,7 +13989,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "restaurant",
+    "primaryCategory": "cafe",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "FoodAndDrink"
@@ -13586,8 +14073,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "primaryCategory": "cafe",
+    "secondaryCategories": [
+      "restaurant"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -13851,7 +14340,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hot_spring",
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -13918,7 +14410,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "campsite"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -13973,7 +14467,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -14041,7 +14537,7 @@
     "duration": null,
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 293.12
+      "amount": 285.53
     },
     "location": {
       "lat": "65.0770261",
@@ -14092,7 +14588,9 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "cafe"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -14277,7 +14775,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -14332,7 +14832,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -14393,7 +14895,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14457,8 +14961,10 @@
     "isOpen": true,
     "isSecret": false,
     "isTopFavorited": true,
-    "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "primaryCategory": "sightseeing",
+    "secondaryCategories": [
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14511,14 +15017,16 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
     "duration": null,
     "estimatedPrice": {
       "currency": "USD",
-      "amount": 187.6
+      "amount": 182.74
     },
     "location": {
       "lat": "63.992603",
@@ -14835,7 +15343,9 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "restaurant"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -14920,7 +15430,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -14980,7 +15493,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -15021,7 +15537,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -15064,8 +15582,11 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "primaryCategory": "cafe",
+    "secondaryCategories": [
+      "restaurant",
+      "bakery"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -15089,7 +15610,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "restaurant",
+      "winery",
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -15138,7 +15663,11 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "photospot",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -15192,7 +15721,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -15456,7 +15988,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -15497,7 +16031,9 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hostel"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -15551,8 +16087,10 @@
     "isOpen": true,
     "isSecret": false,
     "isTopFavorited": false,
-    "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "primaryCategory": "wildlife",
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -15619,7 +16157,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "wildlife",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -15655,7 +16196,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -15796,7 +16339,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -16035,7 +16580,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -16086,7 +16633,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "homes",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -16141,7 +16692,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -16165,7 +16719,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -16317,7 +16873,9 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -16537,7 +17095,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -16623,7 +17183,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "area"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -16799,7 +17361,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "restaurant"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -16881,8 +17445,8 @@
     "title": "Ferry station to Vestmannaeyjabær",
     "slug": "ferry-station-to-vestmannaeyjabaer",
     "description": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"Landeyjahöfn is a ferry port along the south coast of Iceland, perfect for visitors hoping to explore the popular Westman Islands.\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"The ferry ride is about 40 minutes each way and departure times vary throughout the seasons but the ferry does run year-round. You may board the ferry on foot and explore Vestmannaeyjabær on foot or, book a ticket to drive onto the ferry and have the comfort of your vehicle upon arrival to the island. The ferry does not stop at the smaller islands but you can get some cool photos of the islands on your way there and back.\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"You do not have to book tickets in advance but it can be helpful and a time saver. Beware that booking ferry tickets in early August can be challenging because of Iceland's annual multi-day music festival on the island.\"}]},{\"type\":\"paragraph\",\"content\":[{\"type\":\"text\",\"text\":\"**You must arrive at the ferry terminal no later than 30 minutes PRIOR to your scheduled departure.\"}]}]}",
-    "isOpen": false,
-    "isSecret": true,
+    "isOpen": true,
+    "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "public_transport",
     "secondaryCategories": null,
@@ -16891,6 +17455,19 @@
     },
     "duration": null,
     "estimatedPrice": null,
+    "location": {
+      "lat": "63.53083050000001",
+      "lng": "-20.11703529999999"
+    },
+    "locationName": "Landeyjahöfn",
+    "address": null,
+    "website": "https://herjolfur.is/en/",
+    "regionNames": [
+      "Iceland",
+      "South Iceland",
+      "Rangárþing eystra"
+    ],
+    "detail": {},
     "media": [
       {
         "__typename": "Image",
@@ -16951,7 +17528,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -16998,7 +17578,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "bar"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -17022,7 +17604,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -17069,7 +17653,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "waterfall",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot",
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17099,7 +17686,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "activity",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17146,7 +17737,10 @@
     "isSecret": false,
     "isTopFavorited": true,
     "primaryCategory": "spa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hot_spring",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17211,7 +17805,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "spa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17265,7 +17861,12 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "tours",
+      "culture",
+      "winery",
+      "bakery"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17315,7 +17916,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "bakery",
+      "winery"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -17345,7 +17949,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -17375,7 +17981,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "campsite",
+      "homes",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -17478,7 +18088,11 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa",
+      "activity",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17628,7 +18242,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -17671,7 +18287,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17828,7 +18446,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "spa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17888,7 +18508,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17918,7 +18540,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "park",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "hike"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17948,7 +18573,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -17978,7 +18605,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -18008,7 +18637,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -18074,7 +18705,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -18097,7 +18731,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "restaurant",
+    "primaryCategory": "bakery",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "FoodAndDrink"
@@ -18258,7 +18892,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "cafe",
+      "bakery"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -18383,10 +19020,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "area",
+    "primaryCategory": "car_rental",
     "secondaryCategories": null,
     "categoryClass": {
-      "name": "Experience"
+      "name": "Transportation"
     },
     "duration": null,
     "estimatedPrice": null,
@@ -18414,7 +19051,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "cafe"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -18443,7 +19082,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "activity",
+    "primaryCategory": "shop",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Experience"
@@ -18467,7 +19106,7 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "restaurant",
+    "primaryCategory": "bar",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "FoodAndDrink"
@@ -18498,7 +19137,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -18558,7 +19200,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -18601,7 +19245,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop",
+      "museum"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -18625,7 +19272,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -18649,7 +19299,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -18673,7 +19325,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "culture",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "shop"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -18697,7 +19351,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "campsite",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -18804,7 +19460,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "restaurant"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -18907,7 +19565,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "cafe",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "restaurant",
+      "bakery"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -18966,7 +19627,7 @@
     "isOpen": true,
     "isSecret": false,
     "isTopFavorited": false,
-    "primaryCategory": "hotel",
+    "primaryCategory": "hostel",
     "secondaryCategories": null,
     "categoryClass": {
       "name": "Stay"
@@ -19040,7 +19701,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "museum",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "winery",
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -19288,10 +19952,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "restaurant",
+    "primaryCategory": "car_rental",
     "secondaryCategories": null,
     "categoryClass": {
-      "name": "FoodAndDrink"
+      "name": "Transportation"
     },
     "duration": null,
     "estimatedPrice": null,
@@ -19422,7 +20086,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "cafe",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "bakery"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -19482,7 +20148,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "cafe",
+      "shop"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -19536,7 +20205,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "bar"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -19590,7 +20261,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "museum",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -19692,10 +20365,12 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "primaryCategory": "shop",
+    "secondaryCategories": [
+      "car_rental"
+    ],
     "categoryClass": {
-      "name": "FoodAndDrink"
+      "name": "Experience"
     },
     "duration": null,
     "estimatedPrice": null,
@@ -19813,7 +20488,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -19903,7 +20581,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "activity",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -19950,7 +20630,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "cafe"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -20150,7 +20832,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -20174,7 +20858,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "campsite",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hike"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -20266,7 +20952,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "campsite",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hostel"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -20296,7 +20984,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -20320,7 +21010,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -20356,7 +21048,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "villa",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -20398,8 +21092,11 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "hike",
-    "secondaryCategories": null,
+    "primaryCategory": "sightseeing",
+    "secondaryCategories": [
+      "hike",
+      "photospot"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -20423,7 +21120,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "cafe",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "bakery"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -20545,7 +21244,10 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "activity",
+      "wildlife"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -20670,8 +21372,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "primaryCategory": "activity",
+    "secondaryCategories": [
+      "tours"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -20755,7 +21459,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "bar"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -20845,7 +21551,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "bar"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -21067,7 +21775,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -21097,7 +21807,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "hot_spring",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "spa",
+      "activity"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -21145,7 +21858,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "hotel",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "homes"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -21194,7 +21909,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "tours",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -21284,7 +22001,10 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "sightseeing",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing",
+      "culture"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -21307,8 +22027,10 @@
     "isOpen": false,
     "isSecret": true,
     "isTopFavorited": false,
-    "primaryCategory": "restaurant",
-    "secondaryCategories": null,
+    "primaryCategory": "bakery",
+    "secondaryCategories": [
+      "cafe"
+    ],
     "categoryClass": {
       "name": "FoodAndDrink"
     },
@@ -21429,7 +22151,9 @@
     "isSecret": false,
     "isTopFavorited": false,
     "primaryCategory": "homes",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "hotel"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
@@ -21484,7 +22208,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "photospot",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "beach"
+    ],
     "categoryClass": {
       "name": "Experience"
     },
@@ -21516,7 +22242,9 @@
     "isSecret": true,
     "isTopFavorited": false,
     "primaryCategory": "campsite",
-    "secondaryCategories": null,
+    "secondaryCategories": [
+      "sightseeing"
+    ],
     "categoryClass": {
       "name": "Stay"
     },
